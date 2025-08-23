@@ -1564,8 +1564,8 @@ function redzlib:MakeWindow(Configs)
 	local Window, FirstTab = {}, false
 	function Window:CloseBtn()
 		local Dialog = Window:Dialog({
-			Title = "MYSTERYUS CLIENT",
-			Text = "Voce realmente deseja fechar o MYSTERYUS CLIENT?",
+			Title = "SZ HUB",
+			Text = "Você realmente deseja fechar o SZ HUB?",
 			Options = {
 				{"Confirm", function()
 					ScreenGui:Destroy()
